@@ -12,6 +12,6 @@
   "n_winners": 5,
   "pool_sha256": "cb2b5cbc22e6c87dfcc426da3b1b36156d2b90f986e6201b8326dd64d2faec9e",
   "method": "python secrets.SystemRandom uniform sample",
-  "published_at": "2026-12-09T10:24:53Z",
+  "published_at": "2026-12-10T05:26:12Z",
   "note": "Names shown first name + last initial only. Emails are never published."
 }

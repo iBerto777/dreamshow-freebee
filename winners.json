@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-08",
-  "weekday": "Tue",
+  "date": "2026-12-09",
+  "weekday": "Wed",
   "prize": "1,000 CREDITS",
   "winners": [
-    "Gail S.",
-    "Mayra A.",
-    "Pacita B.",
-    "Donna S.",
-    "Lajuana S."
+    "James G.",
+    "Laura Z.",
+    "Analiza C.",
+    "Rudy A.",
+    "Juanito V."
   ],
   "n_winners": 5,
   "pool_sha256": "cb2b5cbc22e6c87dfcc426da3b1b36156d2b90f986e6201b8326dd64d2faec9e",
-  "method": "python secrets.SystemRandom uniform sample",
-  "published_at": "2026-12-10T05:26:12Z",
+  "method": "python secrets.SystemRandom weighted sample without replacement",
+  "published_at": "2026-12-10T13:43:37Z",
   "note": "Names shown first name + last initial only. Emails are never published."
 }
